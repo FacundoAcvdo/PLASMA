@@ -1,22 +1,77 @@
 {
-  "accuracy": 0.9383334638169054,
-  "f1": 0.9384041915387222,
-  "precision": 0.9383308137413334,
-  "recall": 0.9384775808133472,
-  "n_train": 153275,
-  "n_test": 38319,
+  "accuracy": 0.9360783184566657,
+  "f1": 0.9363432563474271,
+  "precision": 0.9358065860775323,
+  "recall": 0.9368805425143454,
+  "n_train": 146832,
+  "n_test": 38203,
+  "train_breakdown": {
+    "n_en": 142012,
+    "n_es_translated": 4800,
+    "n_es_seeds": 20
+  },
+  "internal_test_breakdown": {
+    "all": {
+      "n": 38203,
+      "n_pos": 19170,
+      "n_neg": 19033,
+      "accuracy": 0.9360783184566657,
+      "f1": 0.9363432563474271,
+      "precision": 0.9358065860775323,
+      "recall": 0.9368805425143454
+    },
+    "en": {
+      "n": 37003,
+      "n_pos": 18568,
+      "n_neg": 18435,
+      "accuracy": 0.9368970083506742,
+      "f1": 0.9370942105121366,
+      "precision": 0.9375235836343054,
+      "recall": 0.9366652305040931
+    },
+    "es_translated": {
+      "n": 1200,
+      "n_pos": 602,
+      "n_neg": 598,
+      "accuracy": 0.9108333333333334,
+      "f1": 0.913917940466613,
+      "precision": 0.8861154446177847,
+      "recall": 0.9435215946843853
+    }
+  },
+  "independent_holdout": {
+    "en_original_test": {
+      "n": 46354,
+      "n_pos": 23120,
+      "n_neg": 23234,
+      "accuracy": 0.937049661302153,
+      "f1": 0.9369571792766711,
+      "precision": 0.936026936026936,
+      "recall": 0.9378892733564014
+    },
+    "es_translated_test": {
+      "n": 2000,
+      "n_pos": 1000,
+      "n_neg": 1000,
+      "accuracy": 0.9095,
+      "f1": 0.9114914425427872,
+      "precision": 0.8918660287081339,
+      "recall": 0.932
+    }
+  },
   "embedding_model": "intfloat/multilingual-e5-large",
   "embedding_dim": 1024,
+  "sklearn_version": "1.7.2",
   "dataset": "vibhorag101/suicide_prediction_dataset_phr",
-  "extra_csv": [
-    "/train/es_data/suicide_es_train.parquet"
-  ],
-  "date": "2026-10-06T22:46:14.406582+00:00",
+  "methodology": "initial_80_20_en_split_then_6k_removed_from_en_train_translated_80_20_seeds_only_in_train",
+  "date": "2026-12-10T15:38:43.954275+00:00",
   "es_test": {
     "n": 2000,
-    "accuracy": 0.92,
-    "f1": 0.9202392821535393,
-    "precision": 0.9174950298210736,
-    "recall": 0.923
+    "n_pos": 1000,
+    "n_neg": 1000,
+    "accuracy": 0.9095,
+    "f1": 0.9114914425427872,
+    "precision": 0.8918660287081339,
+    "recall": 0.932
   }
 }
